@@ -4,7 +4,6 @@
 
 ### 👋 About Me
 
-- 🎓 Software Engineering student at **Samsun University**
 - 👁️ Working on **computer vision**: physics-based image restoration and object detection
 - 🧪 Interested in **software testing and AI-assisted QA**
 - ☁️ Building **serverless** and **AI-powered** apps
