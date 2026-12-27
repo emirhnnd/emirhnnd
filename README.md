@@ -1,30 +1,24 @@
 <div align="center">
-
 <img src="banner.jpg" width="100%" alt="Emirhan DEDE — projects" />
-
-<a href="https://github.com/emirhnnd">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=4FC3F7&center=true&vCenter=true&width=520&lines=Building+web+apps+with+React+%2B+TypeScript;Writing+tests+that+catch+bugs+early;Exploring+AI-powered+QA+and+automation;Simulating+the+Solar+System+with+three.js" alt="Typing SVG" />
-</a>
-
 </div>
-
----
 
 ### 👋 About Me
 
-- 🎓 University student focused on **software implementation and testing**
-- 🧪 Interested in **software testing & QA** — end-to-end testing, test automation and AI-assisted QA
-- ⚛️ Building web apps and browser extensions with **React, TypeScript and Vite**
-- 🌌 Exploring **3D graphics and physics simulation** with three.js and hand-written GLSL shaders
-- 🌱 Always learning by shipping small, real projects
+- 🎓 Software Engineering student at **Samsun University**
+- 👁️ Working on **computer vision**: physics-based image restoration and object detection
+- 🧪 Interested in **software testing and AI-assisted QA**
+- ☁️ Building **serverless** and **AI-powered** apps
+- 🌌 Exploring **3D simulation** with three.js and GLSL
 
 ---
 
 ### 🛠️ Tech Stack
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=ts,js,python,cs,cpp,html,css&theme=dark" alt="Tech stack" />
-</p>
+**Languages:** Python · TypeScript · JavaScript · C# · C++ · HTML · CSS · GLSL<br>
+**AI & Computer Vision:** PyTorch · YOLO<br>
+**Web & 3D:** React · Vite · three.js<br>
+**Testing:** Playwright · Vitest<br>
+**Cloud & Tools:** AWS (Lambda, DynamoDB, SAM) · GitHub Actions · MCP
 
 ---
 
@@ -32,13 +26,13 @@
 
 | Project | Description | Stack |
 |---|---|---|
-| 📈 [**yzm301-teardown-t-paired**](https://github.com/emirhnnd/yzm301-teardown-t-paired) | *powerlab* — G\*Power's paired t-test sample size & power engine, reverse-engineered from the compiled binary and rewritten clean-room as a CLI, MCP server and Turkish AI agent. Matches G\*Power on 40/40 oracle cases, 101 tests passing. | Python · MCP · CLI |
-| 🌌 [**Celestia**](https://github.com/emirhnnd/Celestia) | Browser-based 3D Solar System simulation driven by real ephemeris data — real planet positions and eclipses, NASA textures, N-body gravity and a "what if?" lab to collide planets or turn the Sun into a black hole. | three.js · GLSL · astronomy-engine |
-| 🐤 [**Canary-Demo**](https://github.com/emirhnnd/Canary-Demo) | AI QA engineer for Turkey — reads a GitHub repo, extracts critical user flows with AI and writes Playwright end-to-end tests for them. Inspired by YC startup Canary. | TypeScript · Playwright |
-| 🛡️ [**ToS-risk-extension**](https://github.com/emirhnnd/ToS-risk-extension) | Chrome extension that analyzes Terms of Service, privacy policies and subscription terms with an LLM — and double-checks the LLM instead of trusting it blindly. | TypeScript · Manifest V3 · Vite |
-| 🧠 [**lumosity-brain-lab**](https://github.com/emirhnnd/lumosity-brain-lab) | Synaptix — brain-training mini games for memory, attention and processing speed. | React · Vite |
-| 📚 [**React-Edu-Website**](https://github.com/emirhnnd/React-Edu-Website) | Interactive React & TypeScript learning platform with dark/light mode, progress tracking, quizzes and live code examples. | React · TypeScript |
-| 🏫 [**Samsun-Universitesi**](https://github.com/emirhnnd/Samsun-Universitesi) | Modern university faculty homepage design for Samsun University, built as a graphical user interface design project. | TypeScript |
+| 🌊 [**Sayisal-Goruntu-Isleme**](https://github.com/emirhnnd/Sayisal-Goruntu-Isleme) | Restores foggy and underwater images with a physical light-scattering model, and detects underwater waste. Reaches 28.51 dB PSNR on synthetic fog, vs. 17.84 dB for the best classical method tested. | Python · PyTorch · YOLO |
+| 📈 [**yzm301-teardown-t-paired**](https://github.com/emirhnnd/yzm301-teardown-t-paired) | G\*Power's paired t-test engine, reverse-engineered and rewritten as a CLI, MCP server and Turkish AI agent. Matches G\*Power on 40/40 oracle cases, 101 tests passing. | Python · MCP · CLI |
+| 🌌 [**Celestia**](https://github.com/emirhnnd/Celestia) | Browser-based 3D Solar System driven by real ephemeris data, with eclipses, N-body gravity and a "what if?" lab. | three.js · GLSL |
+| ☁️ [**Serverless Telegram Bot**](https://github.com/emirhnnd/241478048-Bulut_Bilisim_Proje) | Course assistant bot with 17 commands, reminders and a daily digest. Runs without an always-on server, with all infrastructure defined as code. | Python · AWS SAM |
+| 📌 [**raptiye**](https://github.com/emirhnnd/raptiye) | AI-native canvas: describe what you need, preview the widget, pin it to your wall. [Live demo](https://raptiye-jade.vercel.app) | React · TypeScript · Gemini |
+| 🐤 [**Canary-Demo**](https://github.com/emirhnnd/Canary-Demo) | Reads a GitHub repo, finds critical user flows with AI and writes Playwright tests for them. Inspired by YC startup Canary. | TypeScript · Playwright |
+| 🛡️ [**ToS-risk-extension**](https://github.com/emirhnnd/ToS-risk-extension) | Chrome extension that analyzes Terms of Service with an LLM, then verifies its claims. | TypeScript · Manifest V3 |
 
 ---
 
@@ -46,12 +40,4 @@
 
 <div align="center">
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=emirhnnd&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</div>
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" />
-
 </div>
